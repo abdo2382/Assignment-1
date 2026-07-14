@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.container {
+  width: 420px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(15px);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  color: white;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  text-align: center;
+
+  margin-bottom: 25px;
+}
+
+input,
+select {
+  width: 100%;
+
+  padding: 13px;
+
+  margin: 10px 0;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #22c55e;
+
+  color: white;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #16a34a;
+
+  transform: scale(1.03);
+}
+
+#result {
+  margin-top: 25px;
+
+  background: white;
+
+  color: #111827;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  line-height: 1.9;
+
+  font-size: 16px;
+}
+
+.pass {
+  color: green;
+
+  font-weight: bold;
+}
+
+.fail {
+  color: red;
+
+  font-weight: bold;
+}
+
+.scholar {
+  color: #2563eb;
+
+  font-weight: bold;
+}

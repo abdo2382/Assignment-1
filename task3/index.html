@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Student Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎓 University Student Portal</h1>
+
+      <input type="text" id="name" placeholder="Student Name" />
+
+      <input type="number" id="attendance" placeholder="Attendance %" />
+
+      <input type="number" id="midterm" placeholder="Midterm Score" />
+
+      <input type="number" id="finalExam" placeholder="Final Exam Score" />
+
+      <input type="number" id="assignment" placeholder="Assignment Score" />
+
+      <select id="payment">
+        <option value="paid">Paid Tuition</option>
+        <option value="unpaid">Unpaid Tuition</option>
+      </select>
+
+      <button onclick="checkResult()">Check Result</button>
+
+      <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATM Banking System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>ATM Banking System</h1>
+
+      <label>Enter PIN</label>
+      <input type="password" id="pin" />
+
+      <label>Select Operation</label>
+      <select id="operation">
+        <option value="withdraw">Withdraw</option>
+        <option value="deposit">Deposit</option>
+        <option value="balance">Check Balance</option>
+        <option value="changePin">Change PIN</option>
+      </select>
+
+      <label>Amount / New PIN</label>
+      <input type="number" id="amount" />
+
+      <button onclick="performOperation()">Submit</button>
+
+      <h2 id="result"></h2>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
